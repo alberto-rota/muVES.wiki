@@ -1,0 +1,1 @@
+This wiki was made and is maintained by [Alberto Rota](https://github.com/alberto-rota/). Contributes, issues and corrections are welcome at [Alberto's email](mailto:alberto1.rota@polimi.it).

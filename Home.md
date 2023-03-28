@@ -3,9 +3,7 @@
 This page will guide you through:
 * [Installation](#Installation)
 * [Usage](#Usage)
-* [Troubleshooting](#Troubleshooting)
 
-A page with an [Example](https://github.com/alberto-rota/muVES/wiki/Example) is also available.
 
 ## Installation
 Weather this repo is downloaded as a zipped package and extracted or it is cloned from Git, make sure that it gets located inside of a folder that inside of the MATLAB *PATH*. 
@@ -36,17 +34,26 @@ Installation is possible via: `HOME > Environment > Set Path > Add with Subfolde
 ### 1. Set up the analysis parameters 
 μVES is highly flexible in terms of prioritizing accuracy or computational time. To best exploit such feature, the `muVES_settings.txt` configuration file can be personalized with the required parameters.
 
+![setting parameters](settings.png)
+
+- Open the `muVES_settings.txt` file [1] in the text editor of your choice (opening it in MATLAB works fine)
+- Edit the parameters as you wish [2].
+- 
 *Example:* By increasing the `Radius Precision` parameters, the radius of a vessel will be calculated by accounting more points along the longitudinal coordinate, granting a higher accuracy but requiring more computation.
 
 A verbose description of each parameter is provided [in the file itself](https://github.com/alberto-rota/muVES/blob/main/muVES%20settings.txt).
 
 
 ### 2. Run the analysis
-Once the analysis parameters have been set up, μVES is ready to run: launch it by opening the file `muVES_3D.m` and then click on the **Run** button in the editor tab (or press F5 as the default keyboard shortcut).
+Once the analysis parameters have been set up, μVES is ready to run: launch it by opening the file `muVES_3D.m` [1] and then click on the **Run** button in the editor tab (or press F5 as the default keyboard shortcut) [2].
 
-You will be prompted to a File Explorer window that you'll use to navigate through your files: select one of the files in the supported formats and click *Open*.
+You will be prompted to a File Explorer window that you'll use to navigate through your files: select your file saved in one of the files in the supported formats [3] and click *Open* [4].
 
-μVES is now running, and its progress can be monitored in the command window. *NOTE* that μVES **does NOT run as a background MATLAB process**, therefore the command window cannot be used for other tasks.
+![start muves](running.png)
+
+μVES is now running, and its progress can be monitored in the command window. 
+
+***NOTE***: μVES **does NOT run as a background MATLAB process**, therefore the command window cannot be used for other tasks.
 
 The computational time that μVES requires is dependent on:
 * The specs of your machine (CPU and RAM speed above all)
@@ -67,7 +74,7 @@ struct with fields:
     flat: ...
      ...: ...
 ```
-in the *Command Window*, μVES will have finished its analysis. 
+in the *Command Window*, μVES has finished its analysis. 
 
 **Output files are saved in the same directory of your input files and with its same name, but different extensions**. For example, if you performed an analysis on
 
@@ -80,15 +87,18 @@ you will find output files in the folder
 namely:
 * `filename.mat`: Contains a MATLAB variable named `mvn` with numerical results of the analysis, as the average length, radius, eccentricity, *etc*. It contains also the segmented and the skeletonized images of the network, as well as a list of its branches and their connectivity. The file [muVES_legend.txt](https://github.com/alberto-rota/muVES/blob/main/muVES%20legend.txt) is a detailed description of all the fields of the struct `mvn`
 * `filename.bmp`: Contains a 2D projection of the 3D image
-* `filename_radius.pts` and `filename_bifurcation.pts`: Input files for a 3D Poiseuille-Darcy Finite Elements simulation
+* `filename_radius.pts` and `filename_bifurcation.pts`: Input files for a 3D Poiseuille-Darcy Finite Elements simulation (only if the parameter in `muVES_settings.txt` configuration is set to output them)
+
+The contents of the `.mat` file are also accessible from the MATLAB workspace under the `ans` variable. A legend on the fields of the struct `mvn` is provided in the file [muVES_legend.txt](wiki/legend.md)
 
 ### 4. Visualizing Results
 The repository also includes the script `muVES_visualize.m`. This script produces appealing graphs and visual representations for the analysis performed by μVES.
 
-In the same way as any other MATLAB script, it must be run with a click on the **Run** button in the editor tab (or with F5 as the default keyboard shortcut).
+In the same way as any other MATLAB script, it must be run with a click on the **Run** button in the editor tab (or with F5 as the default keyboard shortcut). Upon running, it will prompt the user to select the `.mat` file produced by the μVES analysis.
 
+Although the plotting and rendering of the graphs and 3D models usually does not require toomuch time, specific plots can be skipped by setting the corresponding parametrs to `0` in the first lines of the script.
 
-
+![viz parameters](viz_parameters.png)
 
 
 
