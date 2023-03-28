@@ -1,4 +1,4 @@
-# MVN Legend
+**CONTENTS OF THE OUTPUT STRUCT**
 * info: 		General information about the network
    * chrono: 		Computational time used for all the steps of the analysis
    * hashtable:		Java Hashtable (as a string) with details from microscopy

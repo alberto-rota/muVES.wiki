@@ -89,7 +89,7 @@ namely:
 * `filename.bmp`: Contains a 2D projection of the 3D image
 * `filename_radius.pts` and `filename_bifurcation.pts`: Input files for a 3D Poiseuille-Darcy Finite Elements simulation (only if the parameter in `muVES_settings.txt` configuration is set to output them)
 
-The contents of the `.mat` file are also accessible from the MATLAB workspace under the `ans` variable. A legend on the fields of the struct `mvn` is provided in the file [muVES_legend.txt](wiki/legend.md)
+The contents of the `.mat` file are also accessible from the MATLAB workspace under the `ans` variable. A legend on the fields of the struct `mvn` is provided for easier reading at  [this wiki page]("wiki/Results interpretation.md")
 
 ### 4. Visualizing Results
 The repository also includes the script `muVES_visualize.m`. This script produces appealing graphs and visual representations for the analysis performed by μVES.
