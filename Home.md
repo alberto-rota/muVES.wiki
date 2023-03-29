@@ -3,7 +3,6 @@
 This page will guide you through:
 * [Installation](#Installation)
 * [Usage](#Usage)
-* [μVES 2D](#μVES-2D)
 
 
 ## Installation
