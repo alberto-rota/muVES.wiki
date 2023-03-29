@@ -3,6 +3,7 @@
 This page will guide you through:
 * [Installation](#Installation)
 * [Usage](#Usage)
+* [μVES 2D](#μVES-2D)
 
 
 ## Installation
@@ -29,7 +30,10 @@ Upon activation, μVES will automatically check for the presence of these packag
 Installation is possible via: `HOME > Environment > Set Path > Add with Subfolders`
 ***
 ## Usage
-μVES is an automated tool for the topological and morphological analysis of 3D images of microvascular networks acquired from confocal microscopy. The supported file extensions are `.oib` and `.nd2`. A surrogate 2D version of μVES is also available and it supports `.bmp` image files.
+μVES is an automated tool for the topological and morphological analysis of 3D images of microvascular networks acquired from confocal microscopy. The supported file extensions are `.oib` and `.nd2`.
+
+A surrogate 2D version of μVES is also available and it supports any standard image file type. However, uncompressed formats like`.bmp` and `.tiff` are preferred.
+The steps for using μVES 2D are analogous to those of its 3D counterpart.
 
 ### 1. Set up the analysis parameters 
 μVES is highly flexible in terms of prioritizing accuracy or computational time. To best exploit such feature, the `muVES_settings.txt` configuration file can be personalized with the required parameters.
