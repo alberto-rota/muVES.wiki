@@ -42,7 +42,9 @@ The steps for using μVES 2D are analogous to those of its 3D counterpart.
 
 - Open the `muVES_settings.txt` file [1] in the text editor of your choice (opening it in MATLAB works fine)
 - Edit the parameters as you wish [2].
-- 
+  
+**Most importantly, set the pixel density in the 3 directions: the value in `μm/px` will be used in outputting the results in `μm`**
+
 *Example:* By increasing the `Radius Precision` parameters, the radius of a vessel will be calculated by accounting more points along the longitudinal coordinate, granting a higher accuracy but requiring more computation.
 
 A verbose description of each parameter is provided [in the file itself](https://github.com/alberto-rota/muVES/blob/main/muVES%20settings.txt).
@@ -94,6 +96,8 @@ namely:
 * `filename_radius.pts` and `filename_bifurcation.pts`: Input files for a 3D Poiseuille-Darcy Finite Elements simulation (only if the parameter in `muVES_settings.txt` configuration is set to output them)
 
 The contents of the `.mat` file are also accessible from the MATLAB workspace under the `ans` variable. A legend on the fields of the struct `mvn` is provided for easier reading at  [this wiki page]("wiki/Results interpretation.md")
+
+**DIMENSIONALITY:** Results are given in μm
 
 ### 4. Visualizing Results
 The repository also includes the script `muVES_visualize.m`. This script produces appealing graphs and visual representations for the analysis performed by μVES.
